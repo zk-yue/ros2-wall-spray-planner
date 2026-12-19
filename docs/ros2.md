@@ -1,6 +1,6 @@
 # ROS 2 仿真与采集
 
-[项目首页](../README.md) · [仿真包](../ros2_ws/src/wall_sim) · [点云算法](../wall_point_cloud/readme.md)
+[项目首页](../README.zh-CN.md) · [仿真包](../ros2_ws/src/wall_sim) · [点云算法](../wall_point_cloud/readme.md)
 
 在 Gazebo 中启动配有 UR3、夹爪和 Livox Avia 的 Husky，面对一扇门和两扇窗。RViz2 显示机器人和实时点云。静止采集后，离线规划器从 PCD 提取墙面并输出二维路径。
 
@@ -10,7 +10,7 @@
 
 ## 安装与构建
 
-本机已构建时可直接跳到[启动与验证](#启动与验证)。所有命令从仓库根目录执行。ROS 节点使用系统 Python，点云规划器使用[单独的虚拟环境](../README.md#快速开始)。只支持 ROS 2 Humble。
+本机已构建时可直接跳到[启动与验证](#启动与验证)。所有命令从仓库根目录执行。ROS 节点使用系统 Python，点云规划器使用[单独的虚拟环境](../README.zh-CN.md#快速开始)。只支持 ROS 2 Humble。
 
 新机器建议使用 **Ubuntu 22.04 x86-64 + ROS 2 Humble**。先按 [ROS 官方二进制包安装指南](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)启用 Universe 和 ROS 2 软件源，再安装以下包。为复用原房间、ODE 多射线实现和扫描表，使用已停止维护的 Gazebo Classic 11。新版 Gazebo Sim 无法直接加载这个插件。
 
