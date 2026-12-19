@@ -1,0 +1,25 @@
+# Local Python environment and generated results
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+/build/
+/dist/
+/outputs/
+.env
+
+*.bag
+*.bag.active
+.vs/
+.vscode/
+.idea/
+.DS_Store
+
+# ROS 2 colcon workspace
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/

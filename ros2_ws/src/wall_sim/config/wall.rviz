@@ -1,0 +1,69 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Tree Height: 500
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Global Options:
+    Fixed Frame: odom
+    Background Color: 13; 26; 43
+    Frame Rate: 25
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Floor
+      Cell Size: 0.5
+      Plane Cell Count: 20
+      Color: 86; 115; 144
+      Alpha: 0.35
+      Offset: {X: 1.5, Y: 0, Z: -0.13}
+      Enabled: true
+    - Class: rviz_default_plugins/RobotModel
+      Name: Husky + UR3
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Livox Avia
+      Enabled: true
+      Topic:
+        Value: /scan/livox
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Color Transformer: FlatColor
+      Color: 66; 228; 213
+      Axis: Z
+      Autocompute Value Bounds: true
+      Position Transformer: XYZ
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0.38
+      Alpha: 0.65
+    - Class: rviz_default_plugins/LaserScan
+      Name: Front laser
+      Enabled: false
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 8.2
+      Focal Point: {X: 2.7, Y: 0.0, Z: 0.8}
+      Pitch: 0.26
+      Yaw: 3.79
+      Target Frame: odom
+Window Geometry:
+  Width: 1360
+  Height: 840
+  X: 310
+  Y: 120

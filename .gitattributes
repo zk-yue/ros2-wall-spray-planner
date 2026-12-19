@@ -1,0 +1,7 @@
+*.pcd binary
+*.gif binary
+*.png binary
+*.stl binary
+*.dae binary
+*.sh text eol=lf
+ros2_ws/src/wall_sim/assets/scan_mode/*.csv binary
